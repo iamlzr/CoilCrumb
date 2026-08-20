@@ -137,18 +137,18 @@ export default function Home() {
         />
         <div className="mt-10 grid gap-5 lg:grid-cols-5">
           <Reveal className="lg:col-span-2">
-            <div className="card card-hover flex h-full flex-col bg-cocoa p-7 text-creamlite">
-              <span className="grid h-14 w-14 place-items-center rounded-2xl bg-butter text-cocoa">
+            <div className="card card-hover flex h-full flex-col p-7">
+              <span className="grid h-14 w-14 place-items-center rounded-2xl bg-vanilla text-pastry">
                 <IconStore className="h-7 w-7" />
               </span>
-              <h3 className="font-display mt-5 text-2xl font-semibold">Pick Up in Store</h3>
-              <p className="mt-2 flex-1 text-sm font-semibold leading-relaxed text-creamlite/75">
+              <h3 className="font-display mt-5 text-2xl font-semibold text-cocoa">Pick Up in Store</h3>
+              <p className="mt-2 flex-1 text-sm font-semibold leading-relaxed text-cocoa-soft">
                 Skip the queue on busy mornings. Order ahead, and we'll text you the moment your box leaves the fryer. Collect from the little green hatch at {BAKERY.line1}.
               </p>
-              <ul className="mt-4 space-y-2 text-sm font-bold">
-                <li className="flex items-center gap-2"><Sparkle className="h-4 w-4 text-butter" /> Ready ~20 minutes after ordering</li>
-                <li className="flex items-center gap-2"><Sparkle className="h-4 w-4 text-butter" /> Today · {today.closed ? "closed (ovens resting)" : today.time}</li>
-                <li className="flex items-center gap-2"><Sparkle className="h-4 w-4 text-butter" /> 2 min from Chalk Farm station</li>
+              <ul className="mt-4 space-y-2 text-sm font-bold text-cocoa">
+                <li className="flex items-center gap-2"><Sparkle className="h-4 w-4 text-caramel-deep" /> Ready ~20 minutes after ordering</li>
+                <li className="flex items-center gap-2"><Sparkle className="h-4 w-4 text-caramel-deep" /> Today · {today.closed ? "closed (ovens resting)" : today.time}</li>
+                <li className="flex items-center gap-2"><Sparkle className="h-4 w-4 text-caramel-deep" /> 2 min from Chalk Farm station</li>
               </ul>
               <a href="#/menu" onClick={() => setMode("pickup")} className="btn btn-caramel mt-6 w-full">
                 Order for pickup <IconArrow className="h-4 w-4" />
